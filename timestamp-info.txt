@@ -1,0 +1,7 @@
+TSA: DigiCert RFC 3161
+URL: http://timestamp.digicert.com
+Imprint: SHA-512
+Archive: obshchestvenny-patent-archive.7z
+SHA-512: 6b363612641c5431b88a892bfb71631069b76389802a8dd838bad69376f219291bebf9bcd12ba94e75499eff97fa2a251a8fdc9b5a419cb97c583e8eb773d221
+Timestamp UTC: 2026-12-02T13:05:02+00:00
+Token message imprint and signature verified locally against the current DigiCert RSA-4096 TSA certificate.
